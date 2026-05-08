@@ -1,0 +1,9 @@
+plan.txt
+miditok_test_input.mid 
+miditok_test_output.mid 
+data/
+test_midi_data/
+outputs/
+models/
+.gradio/
+src/__pycache__/
