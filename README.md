@@ -40,7 +40,7 @@ MIDIAI/
 ### 1. Clone the repository and setup the environment
 Make sure you have Python 3.8 or newer installed.
 ```bash
-git clone https://github.com/your-username/MIDIAI.git
+git clone https://github.com/vlddshk/MIDIAI.git
 cd MIDIAI
 pip install -r requirements.txt
 ```

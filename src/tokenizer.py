@@ -2,7 +2,6 @@ from miditok import REMI, TokenizerConfig
 from symusic import Score, Note, Track 
 from pathlib import Path 
 
-#from .config import 
 
 class MusicTokenizer:
     def __init__(self, params_path=None):
